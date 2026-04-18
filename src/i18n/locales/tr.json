@@ -1,0 +1,116 @@
+{
+  "header": {
+    "title": "Hasar Takip",
+    "brand": "InsureTech",
+    "toggleDark": "Karanlık mod aç/kapat"
+  },
+  "hero": {
+    "claimprocess": "Hasar Süreci",
+    "fileNo": "DOSYA #{{fileNo}}",
+    "remaining": "kalan (tah.)"
+  },
+  "timeline": {
+    "allSteps": "Tüm Adımlar",
+    "stepDetail": "Adım Detayı",
+    "focus": "DETAY · ADIM {{n}}",
+    "userAdded": "KULLANICI EKLEDİ",
+    "note": "Not",
+    "attachment": "Ek Dosya",
+    "file": "Dosya"
+  },
+  "status": {
+    "done": "Tamamlandı",
+    "progress": "Devam ediyor",
+    "pending": "Beklemede",
+    "action": "İşlem gerekli"
+  },
+  "stepTitles": {
+    "Towing Service": "Çekici Hizmeti",
+    "Claim Notification": "Hasar Bildirimi",
+    "Appraisal": "Ekspertiz",
+    "Substitute Rental Vehicle": "İkame Araç",
+    "File Review": "Dosya İnceleme",
+    "Deduction Reason": "Tenzil Nedenleri",
+    "Payment Information": "Ödeme Bilgileri",
+    "Closed": "Kapatıldı"
+  },
+  "ai": {
+    "explainWithAI": "Yapay Zeka ile Açıkla",
+    "generating": "Açıklama oluşturuluyor…",
+    "whatNext": "Sonraki adım",
+    "nextInfo": "Ekibimiz bu adımın durumunu güncelleyecek ve gerekli işlemler hakkında sizi bilgilendirecektir.",
+    "analyzing": "Yapay zeka belgenizi doğruluyor…",
+    "analyzeWithAI": "Yapay Zeka ile Analiz Et",
+    "explanations": {
+      "Towing Service": "Aracınız kaza mahallinden iş ortağımız olan servis merkezine güvenle transfer edildi. Bu adım, aracınızın emniyete alınmasını ve hasar tespiti için hazır olmasını sağlar.",
+      "Claim Notification": "Bu, sigorta hasar talebinizin resmi kaydıdır. Kaza tespit tutanağı, her iki tarafın olay anlatımını teyit eder ve talebinizin temelini oluşturur.",
+      "Appraisal": "Sertifikalı bir uzman hasarı değerlendirdi ve ayrıntılı bir rapor hazırladı. Bu rapor, poliçeniz tarafından karşılanan onarım maliyetlerini belirler.",
+      "Substitute Rental Vehicle": "Aracınız tamir edilirken, poliçe limitleri dahilinde kiralık araç hakkınız bulunmaktadır. Poliçe limitini aşan ek günler sizin sorumluluğunuzdadır.",
+      "File Review": "Hasar ekibimiz toplanan tüm belgeleri ve eksper raporunu inceliyor. Bu, ödeme hesaplanmadan önce doğruluğu sağlar.",
+      "Deduction Reason": "Poliçe şartlarınıza bağlı olarak belirli tutarlar tenzil edilir: mesleki tenzil (meslek bazlı risk), değer kaybı tenzili (araç yaşı/değeri) ve poliçe muafiyetiniz.",
+      "Payment Information": "Tenziller uygulandıktan sonra net tazminat tutarı kayıtlı IBAN numaranıza transfer edilecektir. Lütfen hesap bilgilerinizin doğruluğunu kontrol edin.",
+      "Closed": "Dosyanız tamamen işlenmiş ve kapatılmıştır. Tüm yükümlülükler yerine getirilmiştir. Kayıtlarınız için hasar geçmişi raporu talep edebilirsiniz."
+    }
+  },
+  "insert": {
+    "informationNote": "Bilgi Notu",
+    "additionalAttachment": "Ek Belge",
+    "hint": "not / belge ekle"
+  },
+  "labels": {
+    "pickupLocation": "Alınma Noktası",
+    "towingDate": "Çekici Tarihi",
+    "serviceProvider": "Servis Sağlayıcı",
+    "dateTime": "Tarih ve Saat",
+    "reportType": "Rapor Tipi",
+    "reasonForDamage": "Hasar Nedeni",
+    "reportingParty": "Bildiren Taraf",
+    "contact": "İletişim",
+    "assignmentDate": "Atama Tarihi",
+    "expertFirm": "Eksper / Firma",
+    "vehicle": "Araç",
+    "coveredDuration": "Kapsanan Süre",
+    "extraDuration": "Ekstra Süre",
+    "reviewStarted": "İnceleme Başlangıcı",
+    "estCompletion": "Tah. Tamamlanma",
+    "received": "Alındı",
+    "docsChecked": "Belgeler Kontrol",
+    "underReview": "İncelemede",
+    "decision": "Karar",
+    "reviewNote": "Dosyanız şu anda hasar ekibimiz tarafından incelenmektedir. Sizden herhangi bir işlem beklenmemektedir.",
+    "paidTo": "Ödenen Kişi",
+    "iban": "IBAN",
+    "paymentAmount": "Ödeme Tutarı",
+    "paymentNote": "Not",
+    "outcome": "Sonuç",
+    "closedOn": "Kapanış Tarihi"
+  },
+  "deduction": {
+    "actionRequired": "İşlem gerekli",
+    "uploadCertificate": "Meslek Belgesi Yükle",
+    "UploadOccupationalCertificate": "Meslek Belgesi Yükle",
+    "whyNeeded": "Bu belge neden gerekli?",
+    "whyExplanation": "Meslek belgeniz, istihdam durumunuzu ve mesleki kategorinizi doğrular. Sigorta mevzuatı, tazminatınıza uygulanan doğru mesleki tenzil oranını hesaplamak için bu belgeyi gerektirir. Bu belge olmadan ödeme tutarını kesinleştiremeyiz.",
+    "breakdown": "Tenzil Dökümü",
+    "occupational": "Meslek Tenzili",
+    "appreciation": "Değer Kaybı Tenzili",
+    "policyDeductible": "Poliçe Muafiyeti",
+    "nonDamage": "Hasar Dışı Tutar",
+    "changeFile": "Dosya değiştir"
+  },
+  "noteEditor": {
+    "titlePlaceholder": "Not başlığı…",
+    "contentPlaceholder": "Notunuzu buraya yazın…",
+    "save": "Notu Kaydet",
+    "saved": "Kaydedildi"
+  },
+  "attachmentEditor": {
+    "clickToUpload": "Dosya yüklemek için tıklayın",
+    "fileTypes": "PDF, JPG, PNG maks 10MB",
+    "changeFile": "Dosya değiştir",
+    "remove": "Kaldır"
+  },
+  "error": {
+    "loadFailed": "Hasar verileri yüklenemedi. Lütfen sayfayı yenileyin."
+  }
+}

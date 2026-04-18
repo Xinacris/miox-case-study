@@ -1,0 +1,116 @@
+{
+  "header": {
+    "title": "Claim Orchestrator",
+    "brand": "InsureTech",
+    "toggleDark": "Toggle dark mode"
+  },
+  "hero": {
+    "claimprocess": "Claim Process",
+    "fileNo": "FILE #{{fileNo}}",
+    "remaining": "remaining (est.)"
+  },
+  "timeline": {
+    "allSteps": "All Steps",
+    "stepDetail": "Step Detail",
+    "focus": "FOCUS · STEP {{n}}",
+    "userAdded": "USER-ADDED",
+    "note": "Note",
+    "attachment": "Attachment",
+    "file": "File"
+  },
+  "status": {
+    "done": "Done",
+    "progress": "In progress",
+    "pending": "Pending",
+    "action": "Action needed"
+  },
+  "stepTitles": {
+    "Towing Service": "Towing Service",
+    "Claim Notification": "Claim Notification",
+    "Appraisal": "Appraisal",
+    "Substitute Rental Vehicle": "Substitute Rental Vehicle",
+    "File Review": "File Review",
+    "Deduction Reason": "Deduction Reason",
+    "Payment Information": "Payment Information",
+    "Closed": "Closed"
+  },
+  "ai": {
+    "explainWithAI": "Explain with AI",
+    "generating": "Generating explanation…",
+    "whatNext": "What happens next",
+    "nextInfo": "Our team will update the status of this step and notify you of any required actions.",
+    "analyzing": "AI is validating your document…",
+    "analyzeWithAI": "Analyze with AI",
+    "explanations": {
+      "Towing Service": "Your vehicle was safely transported from the accident scene to our partner service center. This step ensures your car is secured and ready for damage assessment.",
+      "Claim Notification": "This is the official registration of your insurance claim. The agreed minutes document confirms both parties' account of the incident, used as the basis for your claim.",
+      "Appraisal": "A certified expert evaluated the damage and prepared a detailed report. This report determines the repair costs covered by your policy.",
+      "Substitute Rental Vehicle": "While your vehicle is being repaired, you are entitled to a rental car for the covered period. Additional days beyond the policy limit are at your own expense.",
+      "File Review": "Our claims team is reviewing all collected documents and the expert report. This ensures accuracy before calculating your settlement.",
+      "Deduction Reason": "Certain amounts are subtracted based on your policy terms: occupational deduction (profession-based risk), appreciation deduction (vehicle age/value), and your agreed policy deductible.",
+      "Payment Information": "Once deductions are applied, the net settlement will be transferred to the IBAN on file. Please verify your account details are correct.",
+      "Closed": "Your claim has been fully processed and closed. All obligations are fulfilled. You may request a claim history report for your records."
+    }
+  },
+  "insert": {
+    "informationNote": "Information Note",
+    "additionalAttachment": "Additional Attachment",
+    "hint": "insert note / attachment"
+  },
+  "labels": {
+    "pickupLocation": "Pickup Location",
+    "towingDate": "Towing Date",
+    "serviceProvider": "Service Provider",
+    "dateTime": "Date & Time",
+    "reportType": "Report Type",
+    "reasonForDamage": "Reason for Damage",
+    "reportingParty": "Reporting Party",
+    "contact": "Contact",
+    "assignmentDate": "Assignment Date",
+    "expertFirm": "Expert / Firm",
+    "vehicle": "Vehicle",
+    "coveredDuration": "Covered Duration",
+    "extraDuration": "Extra Duration",
+    "reviewStarted": "Review Started",
+    "estCompletion": "Est. Completion",
+    "received": "Received",
+    "docsChecked": "Docs Checked",
+    "underReview": "Under Review",
+    "decision": "Decision",
+    "reviewNote": "Your file is currently being reviewed by our claims team. No action is needed from you at this time.",
+    "paidTo": "Paid To",
+    "iban": "IBAN",
+    "paymentAmount": "Payment Amount",
+    "paymentNote": "Note",
+    "outcome": "Outcome",
+    "closedOn": "Closed On"
+  },
+  "deduction": {
+    "actionRequired": "Action required",
+    "uploadCertificate": "Upload Occupational Certificate",
+    "UploadOccupationalCertificate": "Upload Occupational Certificate",
+    "whyNeeded": "Why do we need this?",
+    "whyExplanation": "Your occupational certificate confirms your employment status and professional category. Insurance regulations require this document to calculate the correct occupational deduction rate applied to your settlement. Without it, we cannot finalize the payment amount.",
+    "breakdown": "Deduction Breakdown",
+    "occupational": "Occupational Deduction",
+    "appreciation": "Appreciation Deduction",
+    "policyDeductible": "Policy Deductible",
+    "nonDamage": "Non-Damage Amount",
+    "changeFile": "Change file"
+  },
+  "noteEditor": {
+    "titlePlaceholder": "Note title…",
+    "contentPlaceholder": "Write your note here…",
+    "save": "Save Note",
+    "saved": "Saved"
+  },
+  "attachmentEditor": {
+    "clickToUpload": "Click to upload file",
+    "fileTypes": "PDF, JPG, PNG up to 10MB",
+    "changeFile": "Change file",
+    "remove": "Remove"
+  },
+  "error": {
+    "loadFailed": "Failed to load claim data. Please refresh the page."
+  }
+}
